@@ -4,7 +4,7 @@
     "details": [
       {
         "appID": "95528648JL.kelin.vladimir.HeartBLE.watchkitapp",
-        "paths": ["*"]
+        "paths": ["/heartble", "/heartble/*"]
       }
     ]
   }
